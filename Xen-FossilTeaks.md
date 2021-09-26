@@ -1,0 +1,1 @@
+Cuts Teak trees in the Tree patches on Fossil island. Uses the shortcut to bank
