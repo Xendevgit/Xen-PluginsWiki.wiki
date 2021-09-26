@@ -1,0 +1,1 @@
+This will withdraw and loot birds nests, depositing the loot in the bank. Use in conjunction with Xen Birdhouse
