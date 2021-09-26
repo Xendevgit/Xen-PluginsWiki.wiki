@@ -1,0 +1,1 @@
+Just a plugin to test and help with developing plugins. Includes menuentry logger
