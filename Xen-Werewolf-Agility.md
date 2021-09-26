@@ -1,0 +1,1 @@
+Runs the Werewolf Agility course in Morytania. Requires a ring of Charos (a)
