@@ -1,0 +1,1 @@
+Mines gem rocks and deposits in the Karamja Gem mine. Requires Karamja diary (hard?)
