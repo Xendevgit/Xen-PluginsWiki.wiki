@@ -1,0 +1,1 @@
+Enhanced version of Ganoms anonymizer. Allows you to set a custom name via config
